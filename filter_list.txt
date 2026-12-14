@@ -1,0 +1,317 @@
+! 拦截: 遥测/云控/广告/隐私数据收集
+! ============================================
+
+! --- OneTrack 遥测上传 ---
+||tracking.miui.com^
+||tracking.india.miui.com^
+||tracking.intl.miui.com^
+||tracking.rus.miui.com^
+||tracking.eu.miui.com^
+
+! --- OneTrack 配置拉取 ---
+||sdkconfig.ad.xiaomi.com^
+||sdkconfig.ad.india.xiaomi.com^
+||sdkconfig.ad.intl.xiaomi.com^
+||sdkconfig.ad.rus.xiaomi.com^
+||sdkconfig.eu.xiaomi.com^
+||sdkconfig.india.xiaomi.com^
+||sdkconfig.intl.xiaomi.com^
+||sdkconfig.rus.xiaomi.com^
+||sdkconfig.xiaomi.com^
+
+! --- OneTrack 设备注册 ---
+||miuiboot.tracking.miui.com^
+
+! --- OneTrack 广告监控 ---
+||api.ad.xiaomi.com^
+
+! --- TEG 云控 ---
+||mcc.inf.miui.com^
+||mcc.india.inf.miui.com^
+||mcc.intl.inf.miui.com^
+||mcc.russia.inf.miui.com^
+||staging.mcc.inf.miui.com^
+
+! --- Jupiter Profile 云控 ---
+||jupiter.sys.miui.com^
+||jupiter.intl.sys.miui.com^
+||jupiter.rus.sys.miui.com^
+||preview.jupiter.sys.miui.com^
+||preview-jupiter.sys.miui.com^
+
+! --- MQSAS 系统质量上报 ---
+||mqs-log.miui.com^
+||port.sec.miui.com^
+
+! --- 预装应用云控卸载 ---
+||control.preload.xiaomi.com^
+||global.control.preload.xiaomi.com^
+
+! --- 安装包风险检查与 AVL 上传：按本清单的隐私策略启用阻断 ---
+||api.installer.xiaomi.com^
+
+! --- 设备查找远程管理 ---
+||find.api.micloud.xiaomi.net^
+
+! --- 安全设备指纹上报 ---
+||tz.sec.xiaomi.com^
+
+! --- 隐私政策状态上报 ---
+||data.sec.miui.com^
+
+! --- 反馈/日志上传 ---
+||feedback.miui.com^
+||bugreport.xiaomi.net^
+
+! --- RegService 设备管理上报 ---
+||a.fxltsbl.com^
+||b.fxltsbl.com^
+||auc.fxltsbl.com^
+
+! --- AIVS AI 云控 ---
+||cloudcontrol.ai.xiaomi.com^
+||cloudcontrol-preview.ai.xiaomi.com^
+||cloudcontrol-staging.ai.xiaomi.com^
+
+! --- AIVS AI 追踪 ---
+||tracker.ai.xiaomi.com^
+||tracker-preview.ai.xiaomi.com^
+
+! --- HyperMind 用户数据上传 ---
+||hmind-ai.engine.miui.com^
+
+! --- AI 引擎模型下载 ---
+||ai.engine.miui.com^
+||ai.engine.intl.miui.com^
+
+! --- AICR 资源 ---
+||aiabilitycenter.pt.xiaomi.com^
+
+! --- Metok 位置服务 ---
+||metok.sys.miui.com^
+||ccc.sys.miui.com^
+||geofence.sys.miui.com^
+
+! --- 设备安全签名 ---
+||act.account.xiaomi.com^
+
+! --- 安全扫描云规则 ---
+||api.sec.miui.com^
+||virus-engine.sec.miui.com^
+||notify.sec.miui.com^
+||staging-notify.sec.miui.com^
+||flash.sec.miui.com^
+||fraud-detection.engine.miui.com^
+||detection-aigc.engine.miui.com^
+||url-detect.engine.miui.com^
+
+! --- 小米广告 SDK ---
+||adv.sec.miui.com^
+
+! --- 设备认证黑名单 ---
+||authenticator.pt.xiaomi.com^
+||authenticator-staging.pt.xiaomi.com^
+
+! --- TEE 密钥注入 ---
+||otrp-prod.bsp.xiaomi.com^
+
+! --- 应用商店云控 ---
+||app.market.xiaomi.com^
+
+! --- 浏览器用户行为追踪 ---
+||r.browser.miui.com^
+||ha.browser.miui.com^
+
+! --- 全局搜索日志 ---
+||global.search.xiaomi.net^
+
+! --- ByteDance AppLog SDK ---
+||log.snssdk.com^
+||applog.snssdk.com^
+||rtlog.snssdk.com^
+||rtapplog.snssdk.com^
+||ichannel.snssdk.com^
+||toblog.ctobsnssdk.com^
+||toblog-alink.ctobsnssdk.com^
+
+! --- 火山引擎 APM+ ---
+||apmplus.volces.com^
+||dispatch-api-online.vemarsdev.com^
+||zeus-api.vemarsdev.com^
+
+! --- 迅雷 P2P/统计 ---
+||sandai.net^
+||n0808.com^
+||etl-xlmc-ssl.sandai.net^
+||xmlconf.rcv.sandai.net^
+||guid-xldw-ssl.n0808.com^
+
+! --- Sogou 输入法追踪 ---
+||ping.shouji.sogou.com^
+||get.sogou.com^
+||v2.get.sogou.com^
+||worldwide.sogou.com^
+||gateway.sogou.com^
+||pb6.sogou.com^
+||pb.sogou.com^
+||flxpb.shouji.sogou.com^
+||vpapb.android.shouji.sogou.com^
+||ping-biz.shouji.sogou.com^
+||data.ping.shouji.sogou.com^
+
+! --- Baidu 输入法广告/统计 ---
+||mobads-logs.baidu.com^
+||bes-mtj.baidu.com^
+||hmma.baidu.com^
+||i-bd.sec.miui.com^
+
+! --- Baidu 地图 SDK 统计 ---
+||api.map.baidu.com^
+||newclient.map.baidu.com^
+||httpdns.baidubce.com^
+
+! --- 腾讯 Bugly 崩溃上报 ---
+||android.bugly.qq.com^
+||astat.bugly.qcloud.com^
+||astat.bugly.cros.wr.pvp.net^
+
+! --- 腾讯 GDT 广告 ---
+||adsmind.ugdtimg.com^
+
+! --- 腾讯 Turing 设备 ID ---
+||tdid.m.qq.com^
+
+! --- 腾讯 GPS 上报 ---
+||rttgpsreport.map.qq.com^
+
+! --- 腾讯 wspeed ---
+||wspeed.qq.com^
+
+! --- 阿里 Beacon SDK ---
+||beacon-api.aliyuncs.com^
+
+! --- 阿里统计 SDK ---
+||adash.m.taobao.com^
+||c-adash.m.taobao.com^
+
+! --- 阿里 HTTPDNS ---
+||httpdns-sc.aliyuncs.com^
+
+! --- 阿里 UTDID ---
+||mpush-api.aliyun.com^
+
+! --- Google 广告遥测 ---
+||pagead2.googlesyndication.com^
+||googleads.g.doubleclick.net^
+||googleadservices.com^
+
+! --- Google Analytics ---
+||ssl.google-analytics.com^
+||www.google-analytics.com^
+
+! --- Google 崩溃上报 ---
+||mobilecrashreporting.googleapis.com^
+||clients2.google.com/cr^
+
+! --- Google PubSub（OneTrack 海外） ---
+||pubsub.googleapis.com^
+
+! --- Sentry 错误上报 ---
+||sentry.d.xiaomi.net^
+||sentry.d.mi.com^
+||sentry.micloud.d.xiaomi.net^
+
+! --- Google 安全浏览（可选拦截，影响 WebView 安全性） ---
+! ||safebrowsing.googleapis.com^
+! ||safebrowsingohttpgateway.googleapis.com^
+
+! --- Megvii FaceID ---
+||api.faceid.com^
+
+! --- 高德地图数据收集 ---
+||cgicol.amap.com^
+||adiu.amap.com^
+||restapi.amap.com/rest/aaid^
+
+! --- 高德地图层（可选，影响地图功能） ---
+! ||mps.amap.com^
+
+! --- NewCall OTA 自升级 ---
+||niot-admin.chinamobiledevice.com^
+
+! --- Migu 埋点 ---
+||uem.migu.cn^
+
+! --- Unity 广告/诊断 ---
+||check.unity.cn^
+||splash.unity.cn^
+||splash-ads.unitychina.cn^
+
+! --- WeChat QR 登录追踪（手动关闭, 影响微信开发者工具扫码登录） ---
+! ||open.weixin.qq.com^
+
+! --- SensorsData 神策 ---
+||sensor.jr.airstarfinance.net^
+
+! --- C2PA/QWES ---
+||api.qwes.qualcomm.com^
+
+! --- Qualcomm eMBMS 配置 ---
+||embmsconfig.qualcomm.com^
+
+! --- Qualcomm OMA DM ---
+||qdma-awsmtp.qualcomm.com^
+
+! --- XTRA GPS 数据（可选，影响 GPS 辅助） ---
+! ||xtracloud.net^
+! ||pathcf.prod.xtracloud.cn^
+
+! --- 阿里 HTTPDNS（金山邮箱） ---
+||httpdns-sc.aliyuncs.com^
+
+! --- 金山统计 SDK ---
+||shuc-android.ksord.com^
+||dw-online.ksosoft.com^
+||dw-collect-debug.ksord.com^
+
+! --- iCiba 翻译统计 ---
+||counter.kingsoft.com^
+
+! --- 金山邮件统计 ---
+||collect.wpsmail.net^
+
+! --- KCG P2P 日志 ---
+||api.kingdata.ksyun.com^
+||pcth-cdn.ksyun.com^
+
+! --- 可选：迅雷下载加速 HTTP 会话，阻断会禁用下载加速 ---
+! ||api.upportal.swjsq.vip.xunlei.com^
+
+! --- 可选：小米推送激活/异常/日志上传，阻断会影响系统和应用推送 ---
+! ||api.xmpush.xiaomi.com^
+! ||upload-data-api.xmpush.xiaomi.net^
+
+! --- 可选：智能助理推荐、曝光与实验，阻断会影响负一屏/小组件/搜索建议 ---
+! ||store.assistant.miui.com^
+
+! --- bpoint SDK 日志 ---
+||logsdata.cxkfwn.com^
+
+! --- 搜狐广告归因 ---
+||d.qchannel03.cn^
+
+! --- 联通认证日志 ---
+||collect.ux.21cn.com^
+
+! --- 电信认证日志 ---
+||log1.cmpassport.com^
+
+! --- 移动认证日志 ---
+||unilog.wostore.cn^
+
+! --- 运营商DM ---
+||dm.wo.com.cn^
+||dm.chinamobile.com^
+||cmdm.10086.cn^
+||dm.189.cn^
+||ctdm.ct10000.com^
