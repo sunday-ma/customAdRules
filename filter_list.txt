@@ -166,7 +166,7 @@
 ||i-bd.sec.miui.com^
 
 ! --- Baidu 地图 SDK 统计 ---
-||api.map.baidu.com^
+! ||api.map.baidu.com^
 ||newclient.map.baidu.com^
 ||httpdns.baidubce.com^
 
